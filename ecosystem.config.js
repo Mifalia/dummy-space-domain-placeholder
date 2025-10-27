@@ -2,7 +2,7 @@ module.exports = {
   apps: [
     {
       script: 'build/index.js',
-      name: 'TO_BE_CHANGED',
+      name: 'DUMMY_PLACEHOLDER',
       env_development: {
         NODE_ENV: 'development',
       },
